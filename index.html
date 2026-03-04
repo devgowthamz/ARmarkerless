@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Simple AR Box</title>
+  <title>Simple AR Box Marker less</title>
 
   <!-- A-Frame -->
   <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
@@ -16,7 +16,6 @@
   <a-scene
     embedded
     vr-mode-ui="enabled: false"
-    renderer="logarithmicDepthBuffer: true;"
     arjs="sourceType: webcam; debugUIEnabled: false;"
   >
 
@@ -24,11 +23,12 @@
     <a-camera position="0 0 0"></a-camera>
 
     <!-- Object fixed in front of camera -->
-    <a-box
-      position="0 0 -2"
-      rotation="0 45 0"
-      color="red"
-    ></a-box>
+  <a-box
+  position="0 0 -2"
+  rotation="0 45 0"
+  color="red"
+  scale="0.4 0.4 0.4"
+></a-box>
 
   </a-scene>
 
